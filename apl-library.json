@@ -1,0 +1,20 @@
+{
+  "name": "pyunpack",
+  "package": "pyunpack",
+  "version": "1.0.0",
+  "title": "مكتبة pyunpack — مكتبة pyunpack للغة APL للغة APL",
+  "description": "مكتبة pyunpack للغة APL. كلمات عربية للغة APL تلف حزمة pyunpack.",
+  "entry": "pyunpack_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyunpack"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyunpack"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyunpack"
+}
