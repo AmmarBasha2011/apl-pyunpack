@@ -3,7 +3,7 @@
  "package": "pyunpack",
  "version": "1.0.0",
  "title": "مكتبة pyunpack للغة APL",
- "description": "مكتبة pyunpack للغة APL. كلمات عربية للغة APL تلف حزمة pyunpack.",
+ "description": "فكّ ضغط الأرشيفات بأسماء عربية: الاستخراج والمسارات.",
  "entry": "pyunpack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
